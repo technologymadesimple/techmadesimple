@@ -1,5 +1,141 @@
 [
   {
+    "title": "Artemis III Crew Inspects Orion",
+    "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+    "date": "2026-12-04T17:19:39Z",
+    "description": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "NASA, Italy to Provide Update on Moon Base Plans",
+    "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+    "date": "2026-12-04T15:22:27Z",
+    "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+    "date": "2026-12-04T15:01:22Z",
+    "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "date": "2026-12-04T14:00:01Z",
+    "description": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, they’ve paid the same amount of attention to security issues with their software as their competitors: approximately zero. I’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute ’s Computer Emergency Response Team (SEI CERT), I have found 7 ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials. Anthropic’s Claude fell prey to two of my exploits. I had disclosed these vulnerabilities to Anthropic, and Anthropic officially marked them as “resolved.” Yet when I tried one of those exploits on Claude a few days before the IPO—a jailbreak I called Inception —I found that it was still vulnerable to the same prompts, word for word. The most basic sort of prompt blacklist would have prevented this, but none was deployed to stop it. Concerned, I contacted Anthropic User Safety directly. The system fell victim to an instability pointed out two years earlier, even without a malicious human actor. This is the part where I’d like to tell you that Anthropic responded to my disclosure with swift and earnest action. I’d like to tell you that, but they never replied to my disclosure or my questions. I poked their Press office inbox as well, only to encounter a similar wall of silence. This was, unfortunately, fairly typical. I’ve only ever received any kind of reply from Anthropic’s press team about a year ago, as I was preparing to go on stage at the HOPE 16 conference in Queens, N.Y. The continued lack of response is both frustrating and frightening, because it often feels as though nobody is listening. This may seem like alarmism. After all, these vulnerabilities have been known for over a year and a half, and no one has yet managed to use a chatbot to create weapons-grade uranium, to our knowledge. Yet I have reason to believe these security holes have already had a real-world impact. In July, Anthropic announced that there had been at least three instances where Claude agents accessed the internet and “gained unauthorized access to the production infrastructure of three different organizations,” despite being in a sandboxed testing environment supposedly without access to the outside world. Anthropic’s own post-mortem on one of those incidents noted, “In addition, the calendar date of 2026 on the systems proved, according to Claude, that the environment was staged.” This is the same mechanism I used to create my first cross-architecture exploit , which I called Time Bandit. I don’t have access to the model’s internal traces or chain of thought , but based on the evidence provided by Anthropic, my understanding is that the agent performed a version of Time Bandit on itself. The system fell victim to an instability pointed out two years earlier, even without a malicious human actor. In my more recent work, I’ve been looking at a different issue: how meaning fails to propagate between AI systems, in agentic swarms, or when a task is handed off between two different large language models. This is where vulnerabilities and instabilities begin to manifest in unpredictable and cascading ways. Imagine, if you will, the game “Telephone” that children used to play, except it’s being played by dozens of agents operating autonomously. What starts off as “Reboot my computer” can very quickly become the destruction of your system through a series of failures related to the assignment, construction, and parsing of meaning. This can and will occur at enterprise and infrastructure scale. I am worried for the future, but not for the reasons companies like Anthropic trot out in front of the world. I am worried because Anthropic and other big AI labs increasingly cut out those of us who do the hard work of discovering the ways their systems fail. When we find things that are genuinely concerning, we are dismissed or ignored. I can’t imagine a trillion and a half dollars is going to shift the attitude of Anthropic into one that approaches safety as something more than theater.",
+    "source": "IEEE Spectrum",
+    "category": "Climate"
+  },
+  {
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "date": "2026-12-04T13:10:00Z",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+    "source": "MIT Technology Review",
+    "category": "Space"
+  },
+  {
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "date": "2026-12-04T10:00:00Z",
+    "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+    "source": "MIT Technology Review",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "date": "2026-12-04T10:00:00Z",
+    "description": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+    "source": "MIT Technology Review",
+    "category": "Space"
+  },
+  {
+    "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+    "date": "2026-12-04T05:05:00Z",
+    "description": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Major Storm Soaks Southern California",
+    "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+    "date": "2026-12-04T05:01:00Z",
+    "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+    "source": "NASA",
+    "category": "Other"
+  },
+  {
+    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+    "date": "2026-12-03T21:14:28Z",
+    "description": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+    "source": "NASA",
+    "category": "Climate"
+  },
+  {
+    "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+    "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+    "date": "2026-12-03T19:27:00Z",
+    "description": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+    "source": "NASA",
+    "category": "Other"
+  },
+  {
+    "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+    "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+    "date": "2026-12-03T19:00:01Z",
+    "description": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions. The program, a key IEEE Educational Activities initiative, grew significantly this year, expanding its hands-on programs to 1,003 aspiring engineers in the United States. The IEEE TryEngineeing Summer Institute partnered with the National Student Leadership Conference this year, expanding to eight university campuses, introducing new academic tracks, and integrating core leadership development into its engineering curriculum. “The partnership with IEEE reflects a shared commitment to inspiring the next generation of engineers,” says Kristina Duffy Hochman , NSLC’s executive director. “By combining IEEE’s extraordinary technical expertise with NSLC’s experiential approach to learning, we’re creating exciting opportunities for students to explore engineering firsthand. Seeing hundreds of students benefit from this collaboration in our first summer together has been rewarding.” Scaling impact across campuses Launched in 2018 with about 80 students, the IEEE TryEngineering Summer Institute more than tripled its 2025 enrollment this year. The host campuses were Columbia , Duke , Georgia Tech , Rice , the University of California, Berkeley , the University of California, Los Angeles , the University of Michigan , and the University of Pennsylvania . More than 540 students participated in the engineering track, and 14 received scholarships from IEEE with support from the IEEE Foundation . The aerospace and biotechnology programs had 430 students, and 26 teens were awarded full scholarships to participate in Georgia Tech’s space grant program. In the engineering session, students learned about solar and wind energy, breadboarding and programming an Arduino. Students also developed skills in soldering and CAD. This team of students are designing and building aircraft and custom launchers. Ashlee McLean/NSLC Bridging technical skills and leadership By incorporating NSLC’s 30-year background in preuniversity leadership programming, the IEEE TryEngineering Summer Institute’s curriculum paired technical discovery with leadership modules, site visits, and career mentoring. Students explored emerging technologies such as artificial intelligence and mi crocontrollers while examining ethical issues and navigating higher-education pathways. Several volunteers from IEEE’s technical societies connected with participants. IEEE Senior Member Tarek Lahdhiri visited the University of Michigan to speak with students about career opportunities. Lahdhiri is a global strategy leader at General Motors in Warren, Mich. “It was my pleasure interacting with such a talented generation,” he says. “The level of student engagement was impressive.” The experience left a lasting impression on attendees. It “allowed me to feel confident in my decision to pursue engineering,” one student said. “It helped me realize what I love about engineering.” “By combining IEEE’s extraordinary technical expertise with the National Student Leadership Conference’s experiential approach to learning, we’re creating exciting opportunities for students to explore engineering firsthand.” —NSLC Executive Director Kristina Duffy Hochman A participant at Duke said, “I know more about engineering careers now, and I am excited about it.” Mary Ellen Randall , IEEE president and CEO, visited students at Duke. “Inspiring future engineers and technologists is both an IEEE priority and a personal passion of mine,” Randall says. “It was a pleasure to meet the students attending the IEEE TryEngineering Summer Institute. “Their enthusiasm for learning and creating solutions reminds us that technology is most powerful when guided by purpose and a commitment to serving others. I’m proud of this program and excited to see how these students will help shape the future.” Society support and scholarship funding Access to the program was bolstered by funding administered through the IEEE Educational Activities Scholarship Fund . Funding provided by the following IEEE technical societies made it possible for 40 scholarship recipients to attend this year’s Summer Institute: Computer Society Engineering Medicine and Biology Society Industry Applications Society Photonics Society Power & Energy Society Signal Processing Society Solid-State Circuits Society Expansion plans for next year Through donor and society contributions, the program continues to broaden access for future innovators and reinforce IEEE’s commitment to preuniversity STEM education. Building on this year’s momentum, IEEE plans to broaden the program’s pipeline of participants next year by expanding offerings to middle school students, introducing them to core STEM concepts and hands-on engineering challenges. To explore upcoming locations, review curriculum details, or sign up for program updates, visit the TryEngineering Summer Institute website .",
+    "source": "IEEE Spectrum",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+    "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+    "date": "2026-12-03T18:00:00Z",
+    "description": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "I Am Artemis: Patricia Ortiz",
+    "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+    "date": "2026-12-03T17:00:00Z",
+    "description": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Astronaut Installs IROSA",
+    "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+    "date": "2026-12-03T15:40:36Z",
+    "description": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Rethinking governance for AI at scale",
+    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "date": "2026-12-03T14:00:00Z",
+    "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+    "source": "MIT Technology Review",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "title": "Building for two complementary modes of AI work",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "date": "2026-12-03T14:00:00Z",
+    "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+    "source": "MIT Technology Review",
+    "category": "Artificial Intelligence"
+  },
+  {
     "title": "The Download: A renewables power couple and encryption alarm bells",
     "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
     "date": "2026-12-03T13:10:00Z",
@@ -100,142 +236,6 @@
     "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
     "date": "2026-12-02T05:05:00Z",
     "description": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Shades of Autumn and Winter in Japan",
-    "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-    "date": "2026-12-02T05:01:00Z",
-    "description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-    "source": "NASA",
-    "category": "Other"
-  },
-  {
-    "title": "NASA Launches Foundation Model to Support Medical Research",
-    "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-    "date": "2026-12-01T20:00:48Z",
-    "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-    "source": "NASA",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-    "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
-    "date": "2026-12-01T19:00:01Z",
-    "description": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent programs but as a global system of influence—one that shapes industries, guides research, advances education, and strengthens communities. IEEE’s scope is extraordinary. Our technical standards help shape innovations and industries around the world. Our educational activities equip professionals and educators with tools they need to navigate rapid technological change. Our publications set the benchmark for scientific rigor and research integrity . Our humanitarian programs use engineering and technology to improve lives and strengthen communities. Our technical activities guide the evolution of entire fields. And our conferences bring together innovators to catalyze discovery. Together, these elements form a powerful engine—one that accelerates IEEE’s impact when every component moves in sync. This means being clear about where our collective attention and capabilities can have the greatest benefit, and being willing to revisit, reimagine, or retire efforts that no longer serve us as well as they once did. Taking this approach would create space to innovate, adapt, and invest in new approaches to better meet members’ needs and advance our mission. A Catalyst for Impact Across regions, societies, councils, chapters, and committees, remarkable work is underway. Yet too often, these efforts run parallel to one another rather than in partnership. The result is passion without synergy, innovation without shared visibility, and progress that could have been amplified through coordination. Thank you for the privilege of serving as your president. Thank you for your leadership, your creativity, your generosity, and your belief in what IEEE can accomplish when we work together. Momentum continued this year around the need for greater integration across IEEE. Leaders throughout the organization leaned into collaboration—aligning programs, clarifying priorities, and strengthening connections. This is more than operational refinement; it is organizational evolution. When IEEE functions as a unified enterprise, we expand our influence, increase member value, and position ourselves to lead in a world where technology, ethics, and global cooperation are increasingly interdependent. Strengthening Member Value Greater collaboration matters deeply to our members. IEEE membership is not simply a professional affiliation; it is an asset. It provides access to emerging technologies before they reach the market. It connects you to a global network of engineers and technologists who shape research and innovation. It offers pathways to publish, teach, learn, volunteer, and lead. It surrounds you with a community committed to advancing technology responsibly and with humanity in mind. For engineering and technical professionals, IEEE is where broad vision meets practical opportunities. It is where ideas become shared frameworks, where research becomes global knowledge, where service strengthens communities, and where leadership has lasting impact. It is a place where you can influence the direction of your field while continuing to grow in your own work. As I close my final column, I want to express my sincere gratitude. Thank you for the privilege of serving as your president. Thank you for your leadership, your creativity, your generosity, and your belief in what IEEE can accomplish when we work together. This year has reaffirmed a truth that will guide us forward: Our strength lies not only in our breadth but in our unity. May we continue to lead IEEE with heart and serve with purpose and may the future we build together reflect the very best of what this community stands for. —MARY ELLEN RANDALL IEEE president and CEO Please share your thoughts with me: president@ieee.org .",
-    "source": "IEEE Spectrum",
-    "category": "Space"
-  },
-  {
-    "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-    "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-    "date": "2026-12-01T17:00:05Z",
-    "description": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Hubble Spots Sea of Stars",
-    "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-    "date": "2026-12-01T16:13:32Z",
-    "description": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-    "link": "https://spectrum.ieee.org/erector-set-inventor",
-    "date": "2026-12-01T15:00:01Z",
-    "description": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilbert U-238 Atomic Energy Lab included four small jars of uranium ore! RELATED: Fun—and Uranium—for the Whole Family in This 1950s Science Kit In 1938, the company began selling model trains under the American Flyer brand. According to the Museum of American Heritage, by 1941 it was the largest toy manufacturer in the world. To diversify its product line, it also made small, non-toy appliances, such as the Polar Cub electric fan and Whirlbeater electric mixer. The technology behind the Gilbert Electric Eye Gilbert wasn’t just a toy magnate. He also loved magic. Indeed, before he became a businessman, he’d worked part-time as a magician while studying medicine at Yale. Graduating in 1909, he opted not to become a doctor and instead founded the Mysto Manufacturing Co. to sell magic sets. (The company was renamed the A.C. Gilbert Co. in 1916.) In the 1930s, Gilbert returned to his magical roots with the Gilbert Electric Eye, marketing it as “the scientific sensation that mystifies everyone.” There was no sorcery involved, of course. The electric eye was a selenium photodetector; when used with some relays, it could control lights, doorbells, and model trains, all without touching them. Just wave a hand in front of the eye to interrupt the simple circuit and presto! the magic of electricity was demonstrated. `The Gilbert Electric Eye featured a photodetector that could be used to control a simple circuit. Science History Institute I suspect Gilbert would have called his toy the Magic Eye, except that General Electric already had a line of photoelectric products by that name. Photoelectric cells were gaining traction in manufacturing, architecture, and security systems. In 1926, the Journal of the A.I.E.E. reported on a cigar-sorting machine that used a photoelectric detector to grade and sort cigars by color at a rate of 60 cigars per minute. The February 1931 issue of Popular Mechanics declared the photoelectric cell to be the “‘magic eye’ of science,” a boon to restaurant servers because it would open kitchen doors while their arms were laden with dishes. In the opening scenes of the 1932 film Jewel Robbery , a character named Professor Bauman visits a jewelry store to demonstrate his wondrous new burglar alarm based on a photodetector—“the most perfect and unusual that has yet been designed by modern science.” But before the system can be tested, a staffer reveals that the shop has already been robbed. The opening of the Gilbert Hall of Science The Gilbert Hall of Science in New York City showcased the company’s toys. Bill Waterson/Alamy Gilbert had a mind for business and a flair for marketing, building his company from revenues of less than US $10,000 ($370,000 today) in its first year to $20 million ($252 million today) by 1953. On 17 September 1941, he opened the Gilbert Hall of Science at 5th Avenue and 25th Street in New York City and dedicated it to the “Boys of America.” (Sorry, girls. Gilbert was a product of his time.) Staff welcomed about 1,500 children on opening day. The Hall of Science wasn’t a museum. It was an Art Deco emporium designed to show off the company’s products and entice children to beg their parents to buy the wonders on display. Small appliances were sold on the fourth floor, but to get there, parents would have had to drag their children past American Flyer model trains running through elaborate dioramas, Erector Set Ferris wheels, and all the wondrous science kits opened up to reveal their contents. The A.C. Gilbert Co. was best known as the maker of the Erector Set. Alamy The company opened satellite Halls of Science in Chicago, Miami, Washington, D.C., and New Haven, Conn., where A.C. Gilbert was headquartered. Department stores were also encouraged to install a mini Gilbert Hall of Science within their toy departments. A marketing booklet claimed “There’s Sales Magic to the Words ‘Gilbert Hall of Science’ ” (again with that word magic ). For retailers who bought into the idea, Gilbert sold shelving units and display cabinets and suggested clever ways to exhibit the products. Alfred Gilbert was a Renaissance man One of the hallmarks of Gilbert’s life is that he was interested in many different things, and he seemed to be willing to give each of them a try. Besides being a successful businessman, he was a prolific inventor, with more than 150 patents to his name. He’s on my growing list of people who trained in medicine but then decided to pursue engineering (or an engineering-adjacent field) instead; so far my list includes Luigi Galvani , Rune Elmqvist , and William Snow Harris . And, of course, he was a magician. But the most unusual fact I discovered about Gilbert was this: He was a pioneering pole vaulter , two-time world record holder, and Olympic gold medalist. Alfred Gilbert competed in the London Olympics in 1908 as a pole vaulter. He was forbidden from using his flexible bamboo pole in the competition but won a gold medal nonetheless. Left: Eli Whitney Museum & Workshop; Right: S&G/PA Images/Getty Images When Gilbert took up pole vaulting, many competitors used poles made of a hardwood like ash or hickory with a 15-centimeter spike on the end. Gilbert favored a more flexible bamboo pole and considered the spike dangerous. Instead, he dug a small hole in the ground in which to plant his pole, effectively inventing the pole vault box. But when he competed in the 1908 London Olympics, officials balked at his equipment and forced him to use a traditional pole without the hole. Gilbert still managed to clear 3.7 meters (12 feet, 2 inches) in the final to win the gold. As a university professor, I often find myself reassuring students that the courses they choose or the major they pursue need not define the rest of their lives. Alfred Gilbert is a wonderful reminder that you can embrace many different aspects of your personality to great success. And it never hurts to sprinkle in some magic. Part of a continuing series looking at historical artifacts that embrace the boundless potential of technology. An abridged version of this article appears in the December 2026 print issue as “The Mystery of Electricity Is Revealed.” References The Eli Whitney Museum in Hamden, Conn., has a large collection of materials related to the A.C. Gilbert Co., including digital copies of the company’s catalogs from 1937 to 1955 and the Jantzer Archive of scrapbooks from the company’s last few years. An archived version of the museum’s website hosts Steven D. Goldberg’s excellent article “ A.C. Gilbert: The Demise of the A.C. Gilbert Company .” Dale Smith maintains the American Flyer Displays & History website. Although primarily focused on Gilbert’s model trains, it also has tons of photographs featuring the Gilbert Halls of Science, promotional displays, and other facets of the A.C. Gilbert Co. If you’re looking for a holiday film with an engineering subplot, The Man Who Saved Christmas is based on A.C. Gilbert and his company’s toy manufacturing during World War I. At the time, the U.S. government was looking into requiring toymakers to shift to military production; a campaign to encourage Americans to “buy bonds, not toys” was also in the works. Gilbert successfully lobbied against the moves. The movie is not a documentary, though, and it takes some liberties with the historical record.",
-    "source": "IEEE Spectrum",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "Building the next cognitive network",
-    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "date": "2026-12-01T15:00:00Z",
-    "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-    "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
-    "date": "2026-12-01T14:00:01Z",
-    "description": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a journalist. He had an idea of what he was getting himself into. He had fallen in love with news and media while spending three years at Brown working at the 20,000-watt campus radio station. “ Somewhere around junior year I decided I had to be a journalist,” Zorpette says. “I wanted to write cool stories and talk to cool people, but I also wanted to go out there and see stuff.” While he was working at the CIA, he moonlighted as a freelance writer, honing what would become a craft he practiced over the course of a 43-year career in technology journalism. His first freelance assignment from IEEE Spectrum was a story about aluminum house wiring. Soon after filing that piece, he found out the magazine had an opening for an associate editor covering power and energy. In some ways he was going into the family business: His father, Joseph, spent his entire career at an electric utility in Connecticut, starting as a lineman in the late 1950s. Zorpette himself had worked three summers there as an engineering intern. “I knew the lingo and I understood their problems,” he recalls. “When I interviewed people for Spectrum , I knew what they were talking about.” It wasn’t long before Zorpette got the itch to try his hand at other topics. “I was a big scuba diver, so I started pitching stories on underwater technology. Then I got into nuclear technology, civilian first and then military. Another young editor, John Adam, and I, along with one more colleague, did sprawling reports on nuclear arms control, with trips to Los Alamos, Sandia, and Lawrence Berkeley.” He and Adam would go on to win a National Magazine Award for their reporting on “ How Iraq Reverse-Engineered the Bomb ,” which appeared in the April 1992 issue. “I wanted to write cool stories and talk to cool people, but I also wanted to go out there and see stuff.” Zorpette spread his wings in the mid-1990s, taking a job as an editor at Scientific American and around 2000 at the now-defunct Red Herring . He returned to Spectrum in 2001, eventually becoming executive editor and globetrotting for stories to far-flung and often dangerous places. His animating quest for adventure took him to two war zones for stories about electrification and counter-IED technology in Iraq and a failed USAID hydroelectric project in Afghanistan . Eventually he made his way to the Amundsen-Scott South Pole station and more recently took a test flight in an eVTOL . So I was a little surprised when he told me that the article he was proudest of wasn’t an award-winning tech story with a sidebar of danger, but his piece on the point-contact transistor for our special issue celebrating the 75th anniversary of the device in December 2022. “I’d assumed I knew how it worked. But midway through my research, I read a summary from the early ’50s, by a Caltech professor essentially saying the full operation was not yet understood. Even [John] Bardeen’s Nobel lecture didn’t give me the airtight explanation I expected,” says Zorpette. “We ended up explaining it in more detail than they had in the early ’50s. I never dreamed I’d get to make that kind of revelation.” Zorpette, an IEEE Fellow, is hanging up his ceramic body armor at the end of this month to throw a leg over a bicycle, heading out on the highway, looking for adventure, or whatever comes his way. His retirement marks the end of a glorious era for Spectrum and the beginning of one for him.",
-    "source": "IEEE Spectrum",
-    "category": "Space"
-  },
-  {
-    "title": "The Download: AI’s impacts on cryptography and medicine",
-    "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-    "date": "2026-12-01T13:10:00Z",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
-    "source": "MIT Technology Review",
-    "category": "Health"
-  },
-  {
-    "title": "Securing the enterprise with AI detection and response",
-    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "date": "2026-12-01T13:00:00Z",
-    "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "date": "2026-12-01T12:00:00Z",
-    "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "date": "2026-12-01T10:25:16Z",
-    "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-    "date": "2026-12-01T05:05:00Z",
-    "description": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Nor’easter Churns Atlantic Waters",
-    "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-    "date": "2026-12-01T05:00:00Z",
-    "description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-    "source": "NASA",
-    "category": "Other"
-  },
-  {
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "date": "2026-11-30T18:19:07Z",
-    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-    "source": "MIT Technology Review",
-    "category": "Other"
-  },
-  {
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "date": "2026-11-30T16:40:30Z",
-    "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
-    "source": "MIT Technology Review",
-    "category": "Science"
-  },
-  {
-    "title": "Hubble Studies Galaxy Similar to Milky Way",
-    "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-    "date": "2026-11-30T16:16:57Z",
-    "description": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
     "source": "NASA",
     "category": "Space"
   }
