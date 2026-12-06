@@ -1,5 +1,13 @@
 [
   {
+    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+    "date": "2026-12-06T05:05:00Z",
+    "description": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
     "title": "The Ups and Downs of Robot Sounds",
     "link": "https://spectrum.ieee.org/robot-sounds",
     "date": "2026-12-05T14:00:01Z",
@@ -230,13 +238,5 @@
     "description": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
     "source": "NASA",
     "category": "Space"
-  },
-  {
-    "title": "How renewables can work together for cheaper power",
-    "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-    "date": "2026-12-02T17:01:00Z",
-    "description": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
-    "source": "MIT Technology Review",
-    "category": "Climate"
   }
 ]
