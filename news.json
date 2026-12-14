@@ -1,5 +1,21 @@
 [
   {
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "date": "2026-12-13T16:59:26Z",
+    "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "date": "2026-12-13T05:05:00Z",
+    "description": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
     "title": "APOD: 2026 December 12 – Phaethon’s Brood",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
     "date": "2026-12-12T05:05:00Z",
@@ -220,22 +236,6 @@
     "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
     "date": "2026-12-09T21:58:09Z",
     "description": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-    "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-    "date": "2026-12-09T20:41:16Z",
-    "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-    "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-    "date": "2026-12-09T19:47:42Z",
-    "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
     "source": "NASA",
     "category": "Space"
   }
