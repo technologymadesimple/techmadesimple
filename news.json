@@ -1,5 +1,125 @@
 [
   {
+    "title": "EIC: Earth Science Technology Office",
+    "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "date": "2026-12-18T16:00:00Z",
+    "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "date": "2026-12-18T15:42:24Z",
+    "description": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+    "source": "NASA",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+    "date": "2026-12-18T15:27:54Z",
+    "description": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+    "source": "NASA",
+    "category": "Climate"
+  },
+  {
+    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+    "date": "2026-12-18T15:26:35Z",
+    "description": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+    "source": "NASA",
+    "category": "Other"
+  },
+  {
+    "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+    "date": "2026-12-18T15:23:15Z",
+    "description": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "LEAP: Legged Exploration Across the Plume",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+    "date": "2026-12-18T15:22:51Z",
+    "description": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+    "source": "NASA",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+    "date": "2026-12-18T15:22:33Z",
+    "description": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+    "date": "2026-12-18T15:22:12Z",
+    "description": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+    "date": "2026-12-18T15:21:17Z",
+    "description": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+    "date": "2026-12-18T15:20:37Z",
+    "description": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "Why Tonga Is Betting on Underwater Volcano Power",
+    "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    "date": "2026-12-18T14:00:01Z",
+    "description": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an undersea cable. Installed on the seabed, the technology won’t be disturbed by storms. Seattle-based startup Endurance Energy is developing the technology. In late 2027, Endurance plans to install a 2-megawatt system 40 to 50 kilometers from Tonga’s main island of Tongatapu, in the Tonga Volcanic Arc. If all goes well, the group will install up to six of these systems over the next few years with a total capacity of up to 12 MW—enough to cover around 80 percent of the peak electricity demand of the 74,000 inhabitants on Tongatapu. But first the company must work through an engineering setback: A September test of Endurance’s largest pilot project, a 100-kilowatt system off the coast of Oregon , stopped producing power just seconds after it started due to multiple component failures. On top of that, experts have doubts about whether these systems can be cost-competitive with other energy sources on a large scale. But for Tonga and other volcanically formed islands, offshore geothermal could turn out to be exactly what’s needed. Tonga’s Undersea Volcano Power In 2022, the undersea eruption of the Hunga Tonga–Hunga Ha’apai volcano triggered a tsunami that cost Tonga an estimated US $90 million in damages —nearly a fifth of the annual GDP. That disaster, along with increasingly frequent Pacific cyclones and volatile petroleum prices, spurred the search for energy options that will be more insulated from catastrophic events and geopolitical whims, says Tonga’s director of energy, ‘Emeline Veikoso Laumanu . An undersea power plant comes with risks of its own, such as destruction by an undersea volcanic eruption. But when it comes to energy these days, “everything is uncertain,” says Laumanu. Endurance Energy tested its undersea power generator, nicknamed Adélie, on the seafloor about 500 kilometers off the coast of Oregon in September 2026. Canadian Scientific Submersible Facility Tonga consumes 70 to 80 gigawatt-hours of electricity annually and relies on imported diesel to supply up to 80 percent of it. Solar and onshore wind power supply the rest, but scaling up those resources would take scarce land from agriculture and housing. Other renewables aren’t ideal for Tonga. Offshore, fixed-bottom wind turbines need shallow continental shelves, but Tonga’s seafloor falls off abruptly into deep waters. Floating wind turbines would require billions in investment and are vulnerable to severe storms. Onshore geothermal systems require aboveground facilities. But offshore geothermal offers a “zero surface footprint,” Laumanu says. In February 2026, Tonga signed a memorandum of understanding with Endurance to proceed with a pilot phase. “This is something new. It’s alien to us because we have never had geothermal before,” she says. Tonga Plans Offshore Geothermal Power When Endurance submerges its system in Tonga’s waters, the company will be looking for fluid hotter than 250 ºC that can be accessed via shallow wells away from areas of past lava flows, says Jennifer Kenyon , Endurance’s vice president of policy and external affairs. The hot fluid will be fed into a power-generation system, where it will heat pressurized CO 2 that is used to spin a turbine. A well drilled into the seafloor [foreground] delivers geothermal fluid to Endurance’s pilot system off the coast of Oregon via an insulated flow line. Canadian Scientific Submersible Facility The entire system must be designed to keep out water in the harsh, high-pressure undersea environment. That’s partly where the Oregon pilot stumbled . First, a software bug triggered the system’s battery to shut down. Then, during a reboot, a small defect in the insulation of one cable let seawater in, shorting two wires. Kenyon says the company plans to have “a regular presence” in Tonga to do repairs and replacements on its commercial system. Such adjustments weren’t possible in Oregon because of the remote location, 500 kilometers off the coast, and limited time with the installation ship, she says. Can Seafloor Geothermal Scale? Roland Horne , director of Stanford University’s geothermal program , is skeptical that offshore geothermal will be economical at scale. A geothermal power plant requires many moving parts, he says. “That’s a pretty tall order to put all of that on the sea bottom,” Horne says. “And you can’t man it.” Putting such a plant at the surface, like on a retrofitted offshore oil and gas platform, isn’t yet cost-competitive with onshore geothermal, he adds. Still, other groups have been exploring the idea of offshore geothermal. A 2023 assessment found geothermal potential along the United Kingdom Continental Shelf in the North Sea. And in 2024, the U.K.-based petroleum producer EnQuest found that its Magnus drilling platform in the same region could be reconfigured for geothermal. If offshore geothermal succeeds in Tonga, Laumanu pledges to spread the word: “We will share with our Pacific region, Caribbean Islands, and we’ll be happy to share with the world.”",
+    "source": "IEEE Spectrum",
+    "category": "Climate"
+  },
+  {
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "date": "2026-12-18T13:10:00Z",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+    "source": "MIT Technology Review",
+    "category": "Other"
+  },
+  {
+    "title": "Why people aren’t always onboard with longevity research",
+    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+    "date": "2026-12-18T10:00:00Z",
+    "description": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+    "source": "MIT Technology Review",
+    "category": "Science"
+  },
+  {
+    "title": "The shocking methane math of the data center boom",
+    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "date": "2026-12-18T10:00:00Z",
+    "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+    "source": "MIT Technology Review",
+    "category": "Climate"
+  },
+  {
+    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+    "date": "2026-12-17T18:30:17Z",
+    "description": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…",
+    "source": "MIT Technology Review",
+    "category": "Other"
+  },
+  {
     "title": "Northern Coalsack Nebula",
     "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
     "date": "2026-12-17T17:13:58Z",
@@ -118,125 +238,5 @@
     "description": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
     "source": "MIT Technology Review",
     "category": "Other"
-  },
-  {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "date": "2026-12-16T13:30:00Z",
-    "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-    "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-    "date": "2026-12-16T13:16:11Z",
-    "description": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "NASA’s Hubble Catches an Exploding Star",
-    "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-    "date": "2026-12-16T13:06:22Z",
-    "description": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Making data security an advantage in the AI era",
-    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "date": "2026-12-16T13:00:00Z",
-    "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "Introducing AI @ Work",
-    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-    "date": "2026-12-16T10:00:00Z",
-    "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-    "date": "2026-12-16T05:05:00Z",
-    "description": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Aqua Satellite Eyes Punjab Fires",
-    "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-    "date": "2026-12-16T05:01:00Z",
-    "description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-    "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-    "date": "2026-12-16T00:30:35Z",
-    "description": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-    "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-    "date": "2026-12-15T18:21:41Z",
-    "description": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Great Egret at NASA Kennedy",
-    "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-    "date": "2026-12-15T16:32:13Z",
-    "description": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-    "date": "2026-12-15T14:49:30Z",
-    "description": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-    "date": "2026-12-15T13:25:33Z",
-    "description": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-    "source": "NASA",
-    "category": "Other"
-  },
-  {
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-    "date": "2026-12-15T13:10:00Z",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
-  },
-  {
-    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-    "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-    "date": "2026-12-15T09:00:02Z",
-    "description": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial deployment requires a different kind of foundation model — one trained for the physical world, not only for the information world. Based on this conviction, the team led by Dr. Ding Wenchao, co-founder and Chief Scientist of TARSBOT, developed AWE, or AI World Engine, TARSBOT’s general-purpose foundation model for embodied AI. This transition is also becoming commercial. TARSBOT and Aptiv are collaborating to deploy embodied AI robots in real industrial environments. Under their agreement, Aptiv expects to complete the deployment of 100-unit TARSBOT A-Series industrial embodied AI robots by the end of this year. These robots will cover 8 manufacturing process categories and 33 application scenarios, including flexible assembly, coordinated inspection, and production management. The first batch has already entered operation in real production-line environments at an Aptiv smart factory. From Information Intelligence to Physical Intelligence For embodied AI, intelligence cannot be separated from interaction. A trustworthy robot must perceive, decide, move, touch, and recover from error within a continuous perception–decision–action loop. This makes physical intelligence fundamentally different from information intelligence: it must learn not only representations of the world, but also the consequences of acting within it. A physical-world foundation model must therefore be constructed differently. It should be trained on large-scale records of interactions among humans, robots, tools, materials, and environments. It must natively integrate multiple modalities: vision, language, touch, proprioception, action, and eventually audio and other sensory streams. In this sense, AWE is designed not merely to “understand” the world, but to model how actions change it. Physical intelligence is fundamentally different from information intelligence: it must learn not only representations of the world, but also the consequences of acting within it. The objective is to create a general-purpose physical agent: a model that can observe a situation, infer intent, reason about constraints, select actions, and continuously self-correct through feedback. That means training on the full loop of perception, decision-making, motion, contact, and outcome. It also requires moving beyond the common approach of adapting an existing language model into a robot controller. For embodied AI, the model architecture itself must reflect physical interaction. This is why TARSBOT believes native training is essential. With sufficient real-world interaction data, it becomes possible to rethink the model’s internal mechanisms rather than inherit all assumptions of models built primarily for text. Attention, memory, temporal abstraction, uncertainty estimation, and control interfaces all need to be reconsidered for closed-loop physical work. The Role of Factories: High-value Tasks, Structured Environments Factories are among the most suitable environments for developing this capability. They provide high-value tasks, structured but diverse environments, measurable outcomes, and repeatable processes. They also expose robots to the practical difficulties that simulations often miss: deformable materials, line-speed pressure, lighting changes, and human collaboration. China’s manufacturing ecosystem is especially important for this phase of embodied AI. It offers a dense array of real-world production scenarios, suppliers, engineering talent, and rapid iteration cycles. TARSBOT and Aptiv plan to leverage these manufacturing environments to connect robotic systems with operational applications and establish a scalable industrial reference for expanding embodied AI across additional scenarios. TARSBOT has also reached cooperation agreements with several industrial customers, and expects deployments of its industrial embodied AI robots approaching 10,000-unit scale by 2027. The Next Bottleneck: Evaluation “As data and pretraining improve, evaluation may become the central bottleneck for embodied AI,” said Dr. Ding Wenchao. For language models, evaluation is imperfect but relatively mature, with public and internal benchmarks, user-feedback loops, and large-scale A/B testing. For embodied AI, evaluation is considerably harder. Public benchmarks are often small, narrow, tied to specific setups, and vulnerable to overfitting. A robot may perform well on a benchmark object set yet fail when material properties, lighting, or task sequencing change. The field also needs gold-standard benchmarks for evaluating embodied foundation models. These standards should evaluate not only task success, but also robustness, recovery, safety, sample efficiency, generalization, and the ability to improve from feedback. “As data and pretraining improve, evaluation may become the central bottleneck for embodied AI.” —Dr. Ding Wenchao, co-founder and Chief Scientist of TARSBOT TARSBOT expects evaluation to mature in stages. The first stage involves richer real-world task testing across industrial scenarios, where success criteria are tied to production outcomes rather than demonstration performance. The second stage is self-generative evaluation. If an embodied model includes a world model capable of predicting physical interaction, that model may also help evaluate candidate policies, detect likely failures, and generate difficult test cases. Such an evaluator will not be perfect — it may hallucinate or miss rare events — but with appropriate data and training loops, it could become an increasingly objective tool for accelerating model iteration. The final stage is a physical sandbox: large-scale, safety-bounded evaluation directly on deployed machines across real production environments. In this stage, the model’s capabilities can be tested against live operational variation, with guardrails that prevent unsafe behavior. This will likely become possible only when robots are deployed at scale and the data, monitoring, and feedback infrastructure are mature. TARSBOT expects to launch a solution centered on evaluation and standards by the end of 2026, to support more systematic testing of embodied AI models in real-world industrial settings. Embodied AI’s Real Test The future of embodied AI will not be determined by a single impressive demo. It will be decided by whether robots can perform economically useful work, reliably, repeatedly, and safely, while improving through real-world deployment. Commercialization and model development must proceed together. Real factories generate the data that foundation models need. Better models expand the range of tasks robots can perform. Better evaluation converts deployment feedback into faster iteration. Embodied AI is beginning to cross from the information world into the physical world. The next generation of foundation models will not merely answer questions. They will perceive, act, adapt, and create value in the real economy. AWE represents TARSBOT’s effort to build that bridge—from real-world applications to global deployment.",
-    "source": "IEEE Spectrum",
-    "category": "Climate"
-  },
-  {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "date": "2026-12-15T08:24:23Z",
-    "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-    "source": "MIT Technology Review",
-    "category": "Artificial Intelligence"
   }
 ]
