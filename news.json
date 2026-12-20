@@ -1,5 +1,21 @@
 [
   {
+    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "date": "2026-12-20T05:05:00Z",
+    "description": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "link": "https://spectrum.ieee.org/california-deepfake-law",
+    "date": "2026-12-19T14:00:01Z",
+    "description": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the California AI Transparency Act (CAITA) is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video, and ensure that users can read them. These machine-readable labels are relatively new: Since last August, CAITA has required the large generative AI providers, such as OpenAI, to add such labels to AI-generated images, audio, and video. California plans to keep ratcheting up the pressure: As of January 2028, it will require camera and smartphone makers to offer watermarking on their devices. Because California is central to technology markets worldwide, 2027 is the year that engineers will have to field the software and hardware needed to reveal deepfakes and ensure that it’s durable enough to survive the rough and tumble of the internet. From metadata to durable provenance CAITA requires companies to make the origin of a file and any unauthorized modifications easy for end users to see, but the law’s wording allows multiple ways of achieving that. One way is to add metadata to media files that the creator cryptographically signs. But because that metadata layer is accessible to anyone, it’s also easy to remove or modify. Another method, called watermarking, secretly modifies data inside the media file, unlike a conventional photographer’s visible watermark on a photo. A consumer is unlikely to notice this type of watermark, and an adversary will have difficulty detecting or modifying it. When labeled digital files become the default, consumers will know to suspect any file missing such a label to be fake. The European Union implemented requirements similar to California’s in 2026. The ideas predate the laws. In 2021, Adobe, Microsoft, and other firms created the Coalition for Content Provenance and Authenticity (C2PA), to develop an open technical standard for signing digital content, akin to the digital certificates that web browsers use to verify a website publisher’s identity. “We are checking the story,” – Tina Nikoukhah , GetReal vice-president of research But when LinkedIn began implementing C2PA labels, it had trouble capturing metadata from different hardware makers. Sociologist David Evan Harris at the University of California, Berkeley, tested devices from Google, Leica, Nikon, and Sony and found that their metadata-capture tools sometimes failed or mislabeled photos. “I spent a lot of time trying to get [one company’s camera] to work, then finally got a [company official] to admit, ‘Oh yeah, it’s a little bit broken,’” Harris says. He discovered, for instance, that converting one camera’s RAW file to JPEG in Adobe Lightroom stripped the C2PA credentials for LinkedIn’s purposes. JPEGs from Google Pixel phones carried inaccurate origin metadata. “Google did not do the C2PA implementation right,” says digital-forensics researcher Hany Farid of Dartmouth College and cofounder of GetReal Security , a startup developing deepfake-detection tools. “These are complicated things, but it’s fixable.” Watermarking and storytelling The job of fixing digital provenance will probably require more than just metadata. Watermarks are more tamper-resistant than metadata. And because watermarks are embedded within the media, they’re more resilient to the kind of cropping, compression, and transmission that can interfere with metadata. Nicolas Bodin, the CEO of AI detection and watermarking firm Label4.AI, in Paris, goes even further: “For provenance, the only approach robust enough to do the job is watermarking. For everything that was never marked, you need forensic detection .” But watermarking comes with signal-processing and cryptographic trade-offs, says Bodin. Embedding resilient watermarks increases computing costs and latency during encoding and decoding. And if you make a watermark too strong or reuse it without implementing a secret key, it may be detectable by a consumer or an adversary. That creates a new risk: If attackers reverse-engineer the watermark generator, they can forge provenance signals. Companies will also need to agree on standards to make watermarks interoperable. In October 2026, Google offered public access to its SynthID watermark-checking site for images, video, and audio from a handful of generative-AI makers. Other companies and organizations will need to back Google’s approach or introduce their own watermarking system for an industry standard to emerge. California may have taken the lead in detecting and fighting deepfakes. But it will have to pick up the pace in order to defeat the emerging threat of real-time deepfakes, says GetReal’s vice president of research Tina Nikoukhah . The same technique used to harmlessly change your background on video calls can also be used to swap in someone else’s face or voice in real time. Fraudsters are already using the technology in job interviews and in investment scams . GetReal is identifying the underlying mathematical transformations in the altered video, to allow its customers to decide if the transformations match the purpose of the call. “We are checking the story,” Nikoukhah says.",
+    "source": "IEEE Spectrum",
+    "category": "Artificial Intelligence"
+  },
+  {
     "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
     "date": "2026-12-19T05:05:00Z",
@@ -222,21 +238,5 @@
     "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
     "source": "MIT Technology Review",
     "category": "Artificial Intelligence"
-  },
-  {
-    "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-    "date": "2026-12-17T05:05:00Z",
-    "description": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Terra’s Parting Shot",
-    "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "date": "2026-12-17T05:00:00Z",
-    "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-    "source": "NASA",
-    "category": "Space"
   }
 ]
