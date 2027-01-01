@@ -1,5 +1,29 @@
 [
   {
+    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+    "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "date": "2027-01-01T05:05:00Z",
+    "description": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
+    "title": "2027 and Still Counting",
+    "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+    "date": "2027-01-01T05:00:00Z",
+    "description": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+    "source": "NASA",
+    "category": "Other"
+  },
+  {
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "link": "https://www.nasa.gov/news-release/nasa/",
+    "date": "2027-01-01T03:02:03Z",
+    "description": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+    "source": "NASA",
+    "category": "Space"
+  },
+  {
     "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
     "link": "https://spectrum.ieee.org/computer-science-board-game",
     "date": "2026-12-31T19:00:02Z",
@@ -214,29 +238,5 @@
     "description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
     "source": "NASA",
     "category": "Other"
-  },
-  {
-    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-    "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-    "date": "2026-12-28T20:58:44Z",
-    "description": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-    "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-    "date": "2026-12-28T15:25:51Z",
-    "description": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-    "source": "NASA",
-    "category": "Space"
-  },
-  {
-    "title": "Webb Telescope Brings Hidden Stars to Light",
-    "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-    "date": "2026-12-28T15:13:01Z",
-    "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-    "source": "NASA",
-    "category": "Space"
   }
 ]
